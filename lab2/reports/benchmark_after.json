@@ -1,0 +1,157 @@
+{
+  "label": "after",
+  "package_version": "0.2.0",
+  "environment": {
+    "python": "3.15.2",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "parameters": {
+    "seed": 2026,
+    "assignments": 10,
+    "repeats": 3,
+    "ngram_size": 3,
+    "thresholds": {
+      "token": 0.27,
+      "ast": 0.59
+    },
+    "output": "пары с score >= порога и score=null в JSONL",
+    "statistic": "медиана по повторам; каждый повтор — отдельный процесс"
+  },
+  "results": [
+    {
+      "size": 100,
+      "method": "token",
+      "repeats": 3,
+      "median_wall_s": 0.0734777000034228,
+      "median_index_s": 0.06623130000662059,
+      "median_compare_s": 0.007246399996802211,
+      "median_peak_rss_mb": 29.47265625,
+      "wall_s_runs": [
+        0.108,
+        0.051,
+        0.073
+      ],
+      "pairs": 450,
+      "grams_total": 16576,
+      "written": 12,
+      "signals": {
+        "cross_student:below_threshold": 435,
+        "cross_student:review_required": 12,
+        "same_student:not_applicable": 3
+      }
+    },
+    {
+      "size": 100,
+      "method": "ast",
+      "repeats": 3,
+      "median_wall_s": 0.17329399997834116,
+      "median_index_s": 0.16877680004108697,
+      "median_compare_s": 0.004892900004051626,
+      "median_peak_rss_mb": 29.203125,
+      "wall_s_runs": [
+        0.173,
+        0.176,
+        0.165
+      ],
+      "pairs": 450,
+      "grams_total": 13443,
+      "written": 17,
+      "signals": {
+        "cross_student:below_threshold": 431,
+        "cross_student:review_required": 16,
+        "same_student:not_applicable": 3
+      }
+    },
+    {
+      "size": 1000,
+      "method": "token",
+      "repeats": 3,
+      "median_wall_s": 0.7338921000482515,
+      "median_index_s": 0.5223931000800803,
+      "median_compare_s": 0.2147413999773562,
+      "median_peak_rss_mb": 71.73828125,
+      "wall_s_runs": [
+        0.778,
+        0.734,
+        0.701
+      ],
+      "pairs": 49500,
+      "grams_total": 167025,
+      "written": 166,
+      "signals": {
+        "cross_student:below_threshold": 49271,
+        "cross_student:review_required": 166,
+        "same_student:not_applicable": 63
+      }
+    },
+    {
+      "size": 1000,
+      "method": "ast",
+      "repeats": 3,
+      "median_wall_s": 1.2352679999312386,
+      "median_index_s": 1.0232491999631748,
+      "median_compare_s": 0.21201879996806383,
+      "median_peak_rss_mb": 64.9140625,
+      "wall_s_runs": [
+        1.224,
+        1.319,
+        1.235
+      ],
+      "pairs": 49500,
+      "grams_total": 135863,
+      "written": 303,
+      "signals": {
+        "cross_student:below_threshold": 49134,
+        "cross_student:review_required": 303,
+        "same_student:not_applicable": 63
+      }
+    },
+    {
+      "size": 5000,
+      "method": "token",
+      "repeats": 3,
+      "median_wall_s": 7.730989099945873,
+      "median_index_s": 2.2652479999233037,
+      "median_compare_s": 5.465741100022569,
+      "median_peak_rss_mb": 255.8515625,
+      "wall_s_runs": [
+        7.698,
+        7.731,
+        8.11
+      ],
+      "pairs": 1247500,
+      "grams_total": 814927,
+      "written": 775,
+      "signals": {
+        "cross_student:below_threshold": 1246490,
+        "cross_student:review_required": 775,
+        "same_student:not_applicable": 235
+      }
+    },
+    {
+      "size": 5000,
+      "method": "ast",
+      "repeats": 3,
+      "median_wall_s": 10.258864899980836,
+      "median_index_s": 5.186949800001457,
+      "median_compare_s": 5.064547899994068,
+      "median_peak_rss_mb": 217.01171875,
+      "wall_s_runs": [
+        10.146,
+        10.342,
+        10.259
+      ],
+      "pairs": 1247500,
+      "grams_total": 660481,
+      "written": 1507,
+      "signals": {
+        "cross_student:below_threshold": 1245758,
+        "cross_student:review_required": 1507,
+        "same_student:not_applicable": 235
+      }
+    }
+  ]
+}

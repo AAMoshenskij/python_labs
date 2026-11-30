@@ -1,0 +1,72 @@
+Профиль 'before': 1000 синтетических записей, 10 заданий, seed 2026, метод ast, записано пар: 303.
+Python 3.15.2, Windows-11-10.0.26200-SP0.
+
+Индекс: 1000 сдач, 135863 n-грамм (с повторами), 126347 уникальных по сдачам.
+Удерживается после построения: 37.10 МБ; пик при построении: 37.47 МБ.
+На сдачу: 38.0 КБ; на n-грамму: 286 байт.
+
+Крупнейшие места удержания памяти (по строкам кода):
+     9.33 МБ  features.py:97
+     8.29 МБ  features.py:98
+     7.74 МБ  features.py:115
+     5.68 МБ  features.py:119
+     3.25 МБ  features.py:100
+     2.16 МБ  features.py:118
+     0.15 МБ  features.py:120
+     0.15 МБ  decoder.py:374
+
+--- cProfile по tottime ---
+         18234189 function calls (18206942 primitive calls) in 8.159 seconds
+
+   Ordered by: internal time
+   List reduced from 167 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   198000    1.218    0.000    2.478    0.000 features.py:82(spans_of)
+   198000    0.819    0.000    1.260    0.000 features.py:43(merge_spans)
+    49500    0.766    0.000    4.653    0.000 compare.py:89(compare_pair)
+   776384    0.418    0.000    0.817    0.000 ast.py:316(iter_child_nodes)
+  3459812    0.347    0.000    0.388    0.000 {built-in method builtins.max}
+     1000    0.320    0.000    0.692    0.001 features.py:89(_grams)
+    49500    0.281    0.000    0.297    0.000 compare.py:27(jaccard)
+     1000    0.274    0.000    2.353    0.002 ast_repr.py:138(ast_units)
+   881053    0.247    0.000    0.549    0.000 compare.py:74(<genexpr>)
+  2242035    0.226    0.000    0.226    0.000 {built-in method builtins.isinstance}
+   198000    0.210    0.000    0.759    0.000 compare.py:73(_ranges)
+  1719820    0.198    0.000    0.198    0.000 {method 'append' of 'list' objects}
+  1085440    0.196    0.000    0.276    0.000 ast.py:304(iter_fields)
+   138863    0.176    0.000    0.898    0.000 ast_repr.py:128(_ordered_children)
+     1000    0.174    0.000    0.174    0.000 {built-in method builtins.compile}
+     1010    0.155    0.000    0.508    0.001 tokens.py:40(token_units)
+   240345    0.122    0.000    0.667    0.000 ast.py:422(walk)
+   219094    0.119    0.000    0.244    0.000 tokenize.py:627(_generate_tokens_from_c_tokenizer)
+
+
+
+--- по cumulative ---
+         18234189 function calls (18206942 primitive calls) in 8.159 seconds
+
+   Ordered by: cumulative time
+   List reduced from 167 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.003    0.003    8.720    8.720 profile_similarity.py:32(process)
+      304    0.038    0.000    4.742    0.016 compare.py:204(scan_pairs)
+    49501    0.050    0.000    4.703    0.000 compare.py:193(iter_pairs)
+    49500    0.766    0.000    4.653    0.000 compare.py:89(compare_pair)
+        1    0.000    0.000    3.928    3.928 pipeline.py:112(build_index)
+        1    0.001    0.001    3.928    3.928 index.py:28(__init__)
+     1001    0.011    0.000    3.925    0.004 pipeline.py:88(features)
+     1000    0.016    0.000    3.718    0.004 features.py:150(extract_features)
+   198000    1.218    0.000    2.478    0.000 features.py:82(spans_of)
+     1000    0.274    0.000    2.353    0.002 ast_repr.py:138(ast_units)
+   198000    0.819    0.000    1.260    0.000 features.py:43(merge_spans)
+   138863    0.176    0.000    0.898    0.000 ast_repr.py:128(_ordered_children)
+   776384    0.418    0.000    0.817    0.000 ast.py:316(iter_child_nodes)
+   198000    0.210    0.000    0.759    0.000 compare.py:73(_ranges)
+     1000    0.031    0.000    0.748    0.001 features.py:103(_feature_set)
+     1000    0.320    0.000    0.692    0.001 features.py:89(_grams)
+     1000    0.078    0.000    0.679    0.001 ast_repr.py:53(imported_names)
+   240345    0.122    0.000    0.667    0.000 ast.py:422(walk)
+
+

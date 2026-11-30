@@ -1,0 +1,72 @@
+Профиль 'after': 1000 синтетических записей, 10 заданий, seed 2026, метод token, записано пар: 166.
+Python 3.15.2, Windows-11-10.0.26200-SP0.
+
+Индекс: 1000 сдач, 167025 n-грамм (с повторами), 152110 уникальных по сдачам.
+Удерживается после построения: 43.91 МБ; пик при построении: 44.22 МБ.
+На сдачу: 45.0 КБ; на n-грамму: 276 байт.
+
+Крупнейшие места удержания памяти (по строкам кода):
+    11.47 МБ  features.py:97
+    10.19 МБ  features.py:98
+     8.04 МБ  features.py:115
+     7.45 МБ  features.py:119
+     3.96 МБ  features.py:100
+     2.16 МБ  features.py:118
+     0.15 МБ  features.py:120
+     0.15 МБ  decoder.py:374
+
+--- cProfile по tottime ---
+         4727401 function calls (4706583 primitive calls) in 1.859 seconds
+
+   Ordered by: internal time
+   List reduced from 147 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     1000    0.392    0.000    0.835    0.001 features.py:89(_grams)
+    49500    0.218    0.000    0.244    0.000 compare.py:107(pair_score)
+     1010    0.149    0.000    0.502    0.000 tokens.py:40(token_units)
+   219094    0.117    0.000    0.248    0.000 tokenize.py:627(_generate_tokens_from_c_tokenizer)
+   222854    0.096    0.000    0.147    0.000 {built-in method builtins.max}
+   167025    0.096    0.000    0.146    0.000 {built-in method builtins.min}
+   845323    0.090    0.000    0.090    0.000 {method 'append' of 'list' objects}
+   218084    0.080    0.000    0.131    0.000 __init__.py:453(_make)
+   668100    0.054    0.000    0.054    0.000 features.py:97(<genexpr>)
+   668100    0.050    0.000    0.050    0.000 features.py:98(<genexpr>)
+     1010    0.050    0.000    0.087    0.000 tokens.py:60(line_signatures)
+   399050    0.047    0.000    0.047    0.000 features.py:99(<genexpr>)
+     1000    0.037    0.000    0.894    0.001 features.py:103(_feature_set)
+        3    0.035    0.012    0.035    0.012 {built-in method _io.open}
+   218088    0.033    0.000    0.033    0.000 {built-in method __new__ of type object at 0x00007FF9F9825CF0}
+   371464    0.030    0.000    0.030    0.000 {built-in method builtins.len}
+   169375    0.024    0.000    0.024    0.000 {built-in method sys.intern}
+   170375    0.020    0.000    0.020    0.000 {method 'setdefault' of 'dict' objects}
+
+
+
+--- по cumulative ---
+         4727401 function calls (4706583 primitive calls) in 1.859 seconds
+
+   Ordered by: cumulative time
+   List reduced from 147 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    1.977    1.977 profile_similarity.py:32(process)
+        1    0.000    0.000    1.665    1.665 pipeline.py:112(build_index)
+        1    0.001    0.001    1.665    1.665 index.py:28(__init__)
+     1001    0.006    0.000    1.662    0.002 pipeline.py:88(features)
+     1000    0.002    0.000    1.490    0.001 features.py:150(extract_features)
+     1000    0.037    0.000    0.894    0.001 features.py:103(_feature_set)
+     1000    0.392    0.000    0.835    0.001 features.py:89(_grams)
+     1010    0.149    0.000    0.502    0.000 tokens.py:40(token_units)
+      167    0.011    0.000    0.286    0.002 compare.py:228(scan_pairs)
+   219094    0.117    0.000    0.248    0.000 tokenize.py:627(_generate_tokens_from_c_tokenizer)
+    49500    0.218    0.000    0.244    0.000 compare.py:107(pair_score)
+     1001    0.003    0.000    0.161    0.000 pipeline.py:55(validate)
+   222854    0.096    0.000    0.147    0.000 {built-in method builtins.max}
+   167025    0.096    0.000    0.146    0.000 {built-in method builtins.min}
+   218084    0.080    0.000    0.131    0.000 __init__.py:453(_make)
+     1000    0.006    0.000    0.095    0.000 tokens.py:95(template_lines)
+   845323    0.090    0.000    0.090    0.000 {method 'append' of 'list' objects}
+     1010    0.050    0.000    0.087    0.000 tokens.py:60(line_signatures)
+
+

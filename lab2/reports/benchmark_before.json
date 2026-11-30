@@ -1,0 +1,157 @@
+{
+  "label": "before",
+  "package_version": "0.2.0",
+  "environment": {
+    "python": "3.15.2",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "parameters": {
+    "seed": 2026,
+    "assignments": 10,
+    "repeats": 3,
+    "ngram_size": 3,
+    "thresholds": {
+      "token": 0.27,
+      "ast": 0.59
+    },
+    "output": "пары с score >= порога и score=null в JSONL",
+    "statistic": "медиана по повторам; каждый повтор — отдельный процесс"
+  },
+  "results": [
+    {
+      "size": 100,
+      "method": "token",
+      "repeats": 3,
+      "median_wall_s": 0.10328909999225289,
+      "median_index_s": 0.06750400003511459,
+      "median_compare_s": 0.0357850999571383,
+      "median_peak_rss_mb": 29.51171875,
+      "wall_s_runs": [
+        0.197,
+        0.103,
+        0.066
+      ],
+      "pairs": 450,
+      "grams_total": 16576,
+      "written": 12,
+      "signals": {
+        "cross_student:below_threshold": 435,
+        "cross_student:review_required": 12,
+        "same_student:not_applicable": 3
+      }
+    },
+    {
+      "size": 100,
+      "method": "ast",
+      "repeats": 3,
+      "median_wall_s": 0.1772768999217078,
+      "median_index_s": 0.15195669990498573,
+      "median_compare_s": 0.025463500060141087,
+      "median_peak_rss_mb": 29.125,
+      "wall_s_runs": [
+        0.177,
+        0.15,
+        0.192
+      ],
+      "pairs": 450,
+      "grams_total": 13443,
+      "written": 17,
+      "signals": {
+        "cross_student:below_threshold": 431,
+        "cross_student:review_required": 16,
+        "same_student:not_applicable": 3
+      }
+    },
+    {
+      "size": 1000,
+      "method": "token",
+      "repeats": 3,
+      "median_wall_s": 3.307891400065273,
+      "median_index_s": 0.5490156000014395,
+      "median_compare_s": 2.7528056000592187,
+      "median_peak_rss_mb": 71.76171875,
+      "wall_s_runs": [
+        3.225,
+        3.329,
+        3.308
+      ],
+      "pairs": 49500,
+      "grams_total": 167025,
+      "written": 166,
+      "signals": {
+        "cross_student:below_threshold": 49271,
+        "cross_student:review_required": 166,
+        "same_student:not_applicable": 63
+      }
+    },
+    {
+      "size": 1000,
+      "method": "ast",
+      "repeats": 3,
+      "median_wall_s": 3.6682694000191987,
+      "median_index_s": 1.048729799920693,
+      "median_compare_s": 2.6072201000060886,
+      "median_peak_rss_mb": 64.796875,
+      "wall_s_runs": [
+        3.619,
+        3.794,
+        3.668
+      ],
+      "pairs": 49500,
+      "grams_total": 135863,
+      "written": 303,
+      "signals": {
+        "cross_student:below_threshold": 49134,
+        "cross_student:review_required": 303,
+        "same_student:not_applicable": 63
+      }
+    },
+    {
+      "size": 5000,
+      "method": "token",
+      "repeats": 3,
+      "median_wall_s": 79.74989850004204,
+      "median_index_s": 2.351412000018172,
+      "median_compare_s": 77.40989190002438,
+      "median_peak_rss_mb": 256.66015625,
+      "wall_s_runs": [
+        79.75,
+        78.567,
+        83.443
+      ],
+      "pairs": 1247500,
+      "grams_total": 814927,
+      "written": 775,
+      "signals": {
+        "cross_student:below_threshold": 1246490,
+        "cross_student:review_required": 775,
+        "same_student:not_applicable": 235
+      }
+    },
+    {
+      "size": 5000,
+      "method": "ast",
+      "repeats": 3,
+      "median_wall_s": 82.06169480003882,
+      "median_index_s": 4.8369556000689045,
+      "median_compare_s": 77.22473919996992,
+      "median_peak_rss_mb": 216.8203125,
+      "wall_s_runs": [
+        82.665,
+        81.804,
+        82.062
+      ],
+      "pairs": 1247500,
+      "grams_total": 660481,
+      "written": 1507,
+      "signals": {
+        "cross_student:below_threshold": 1245758,
+        "cross_student:review_required": 1507,
+        "same_student:not_applicable": 235
+      }
+    }
+  ]
+}
