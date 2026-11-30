@@ -1,0 +1,10 @@
+{
+  "description": "ЛР 2, этап Б: token baseline против AST с нормализацией имён на одном корпусе; абляции — без исключения шаблона и с откатом AST на token при SyntaxError.",
+  "configurations": [
+    {"name": "token", "role": "method", "method": "token", "ngram_size": 3, "exclude_template": true, "on_syntax_error": "error"},
+    {"name": "ast", "role": "method", "method": "ast", "ngram_size": 3, "exclude_template": true, "on_syntax_error": "error"},
+    {"name": "token_no_template", "role": "ablation", "method": "token", "ngram_size": 3, "exclude_template": false, "on_syntax_error": "error"},
+    {"name": "ast_no_template", "role": "ablation", "method": "ast", "ngram_size": 3, "exclude_template": false, "on_syntax_error": "error"},
+    {"name": "ast_token_fallback", "role": "ablation", "method": "ast", "ngram_size": 3, "exclude_template": true, "on_syntax_error": "token_fallback"}
+  ]
+}

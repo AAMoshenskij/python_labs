@@ -1,0 +1,23 @@
+[
+  {
+    "assignment_id": "assignment-01",
+    "allowed_template": "from typing import Iterable\n",
+    "requirements": [
+      "Функция solve возвращает сумму квадратов неотрицательных чисел"
+    ]
+  },
+  {
+    "assignment_id": "assignment-02",
+    "allowed_template": "import sys\n\n\ndef read_words(stream):\n    \"\"\"Читает слова из потока: код из шаблона задания.\"\"\"\n    return stream.read().lower().split()\n\n\ndef top_words(words, n):\n    \"\"\"Вернуть n самых частых слов в виде пар (слово, частота).\"\"\"\n    raise NotImplementedError\n\n\ndef main():\n    words = read_words(sys.stdin)\n    for word, count in top_words(words, 3):\n        print(word, count)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+    "requirements": [
+      "Функция top_words возвращает n самых частых слов"
+    ]
+  },
+  {
+    "assignment_id": "assignment-03",
+    "allowed_template": "def encode(text: str) -> str:\n    \"\"\"Сжать строку: 'aaabcc' -> 'a3b1c2'.\"\"\"\n    raise NotImplementedError\n\n\nif __name__ == \"__main__\":\n    print(encode(input()))\n",
+    "requirements": [
+      "Функция encode выполняет кодирование длин серий"
+    ]
+  }
+]
